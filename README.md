@@ -10,6 +10,7 @@ The Event Management System is a web-based application that allows users to expl
 - Receive notifications and event updates.
 - View previous event registrations.
 - Manage event information.
+- done as completed
 
 ## Project Objectives
 - Simplify event discovery and registration.
